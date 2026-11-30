@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 4 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 217 >>
+stream
+BT /F1 12 Tf 72 740 Td 16 TL
+(Demo University) Tj T*
+(Certificate of Completion) Tj T*
+(Awarded to Ada Lovelace) Tj T*
+(Bachelor of Science, Computer Science \(First Class Honours\)) Tj T*
+(Issued 2026-06-30) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Title (Certificate of Completion) /Producer (Demo University Records System) /CreationDate (D:20260630090000Z) /ModDate (D:20260630090000Z) >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+0000000579 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R /Info 6 0 R >>
+startxref
+741
+%%EOF
+6 0 obj
+<< /Title (Certificate of Completion) /Producer (Sejda PDF Editor) /CreationDate (D:20260630090000Z) /ModDate (D:20261101120000Z) >>
+endobj
+xref
+6 1
+0000000956 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R /Info 6 0 R /Prev 741 >>
+startxref
+1104
+%%EOF

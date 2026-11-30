@@ -1,0 +1,13 @@
+{
+  "name": "authenticity-validator",
+  "version": "1.0.0",
+  "description": "Authenticity Validator for Academia: verifies academic documents and flags suspicious submissions.",
+  "type": "module",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "seed": "node --no-warnings src/seed.js",
+    "test": "node --test --no-warnings"
+  },
+  "license": "MIT"
+}
